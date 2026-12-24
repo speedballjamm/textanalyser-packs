@@ -16710,6 +16710,8 @@ brinquedinho|little toy; plaything (of a person)|o;o
 tudinho|absolutely everything|o
 lugarzinho|a little place, a nice spot|o
 viadinho|little queer, sissy (offensive slur)|o
+baratinha|little cockroach; nice and cheap (f.)|o;o
+ratão|big rat, big mouse|o
 cafezinho|small, strong black coffee, often sweet and offered to guests|o
 fado|fado (Portuguese song of longing); fate|o;o
 réveillon|New Year's Eve (the night and its party)|o

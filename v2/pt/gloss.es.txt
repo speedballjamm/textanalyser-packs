@@ -16740,3 +16740,5 @@ brinquedinho|juguetito; juguete (de una persona)|o;o
 tudinho|absolutamente todo|o
 lugarzinho|un lugarcito, un buen rincón|o
 viadinho|maricón, mariquita (insulto homófobo ofensivo)|o
+baratinha|cucarachita; baratita (f.)|o;o
+ratão|rata grande, ratón grande|o

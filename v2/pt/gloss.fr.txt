@@ -16740,3 +16740,5 @@ brinquedinho|petit jouet; jouet (d'une personne)|o;o
 tudinho|absolument tout|o
 lugarzinho|un petit coin, un endroit sympa|o
 viadinho|petite tapette, chochotte (insulte homophobe)|o
+baratinha|petit cafard, petite blatte; pas chère du tout (f.)|o;o
+ratão|gros rat, grosse souris|o

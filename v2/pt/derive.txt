@@ -161,6 +161,7 @@ presentinho|presente|-inho|diminutive
 olhadinha|olhada|-inha|diminutive
 cavalinho|cavalo|-inho|diminutive
 ratinho|rato|-inho|diminutive
+baratinha|barata|-inha|diminutive
 lanchinho|lanche|-inho|diminutive
 pestinha|peste|-inha|diminutive
 maninho|mano|-inho|diminutive

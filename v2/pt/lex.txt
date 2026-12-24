@@ -16705,6 +16705,8 @@ brinquedinho|||nm
 tudinho|||pron
 lugarzinho|||nm
 viadinho|||nm
+baratinha|5||nf;adj
+ratão|5||nm
 cafezinho|5||nm
 fado|5||nm
 réveillon|5||nm

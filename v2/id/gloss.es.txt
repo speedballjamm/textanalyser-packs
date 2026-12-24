@@ -17249,3 +17249,5 @@ menghayati|apreciar profundamente, tomar a pecho; vivir plenamente (un papel, un
 merapi|Merapi (volcán de Java Central)|o
 menceroboh|allanar, irrumpir (malayo)|v
 menjorok|sobresalir, adentrarse|v
+rambutan|rambután (fruta roja de piel con pelos blandos)|o
+kancil|ciervo ratón (animalito parecido a un ciervo, héroe astuto de los cuentos populares)|o

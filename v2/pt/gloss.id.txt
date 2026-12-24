@@ -16740,3 +16740,5 @@ brinquedinho|mainan kecil; mainan (tentang orang)|o;o
 tudinho|semuanya, tanpa kecuali|o
 lugarzinho|tempat kecil, tempat yang enak|o
 viadinho|banci (hinaan homofobik yang kasar)|o
+ratão|tikus besar|o
+baratinha|kecoak kecil; murah meriah (feminin)|o;o

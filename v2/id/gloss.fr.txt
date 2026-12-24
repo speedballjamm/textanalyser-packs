@@ -17249,3 +17249,5 @@ menghayati|apprécier profondément, prendre à cœur; vivre pleinement (un rôl
 merapi|Merapi (volcan de Java central)|o
 menceroboh|s'introduire, entrer par effraction (malais)|v
 menjorok|faire saillie, avancer|v
+rambutan|ramboutan (fruit rouge à la peau chevelue)|o
+kancil|chevrotain (très petit ruminant, héros rusé des contes populaires)|o

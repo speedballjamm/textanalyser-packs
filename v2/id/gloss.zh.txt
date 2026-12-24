@@ -17249,3 +17249,5 @@ menghayati|深刻领会, 铭记于心; 全身心投入 (角色、信仰)|v;v
 merapi|默拉皮火山 (中爪哇)|o
 menceroboh|擅闯, 闯入 (马来语)|v
 menjorok|突出, 伸出|v
+rambutan|红毛丹 (果皮带软毛的红色水果)|o
+kancil|鼷鹿 (体型很小、样子像鹿的动物, 民间故事中机智的主角)|o

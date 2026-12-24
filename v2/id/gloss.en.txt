@@ -17247,4 +17247,6 @@ lebaran|Lebaran, Eid al-Fitr (holiday at the end of Ramadan)|o
 nyepi|Nyepi, Balinese Day of Silence (Hindu new year)|o
 ogoh-ogoh|ogoh-ogoh (giant demon effigy paraded on the eve of Nyepi)|o
 pecalang|traditional Balinese village guard|o
+rambutan|rambutan (red fruit with a soft hairy skin)|o
+kancil|mouse-deer (tiny deer-like animal, the clever hero of folk tales)|o
 seumur|as old as, the same age as; for the whole of (a life, a time)|o;o

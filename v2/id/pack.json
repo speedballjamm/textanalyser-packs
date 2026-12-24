@@ -1,22 +1,22 @@
 {
   "id": "id",
-  "version": "1.1.201",
+  "version": "1.1.202",
   "minApp": "0.2.5",
   "files": {
     "lex": {
       "path": "lex.txt",
       "license": "unencumbered",
-      "sha256": "a84f518df4c8ab8c54b4a8b6a2dc8b888699b62e19ad3c425ae5edc222c446e9"
+      "sha256": "379d1e00766638c0fbd5929033a20d665d9589d838dbb4154b807c8ad7dc3795"
     },
     "gloss.en": {
       "path": "gloss.en.txt",
       "license": "unencumbered",
-      "sha256": "4d5492d78cacab14c61aa6174fe9a6c03c41e7e3d159cb1587e9c1c42b735084"
+      "sha256": "c8a92feb5b81cd507615690be55dafb4d58ce8bd2f1487073f630dac3f503b83"
     },
     "ranks": {
       "path": "ranks.txt",
       "license": "CC-BY-SA-4.0",
-      "sha256": "00055886c74c4aa3090386bd262179476c123ca4ba39e4ceb19fc60c4e7d7a49"
+      "sha256": "cfdcf8295aae936fd48e88149f9a0e7838f3524797ec3835965fcd9c117fc525"
     },
     "learner": {
       "path": "learner.txt",
@@ -41,7 +41,7 @@
     "gloss.es": {
       "path": "gloss.es.txt",
       "license": "unencumbered",
-      "sha256": "2b29ac25e7e4578f1dfaa7d7b3c2cfb9d1d425e22dc9b545c69c547a93c64b7a"
+      "sha256": "9664897ee4182813669e23162268f51b125dbd275ae43cb9f08f1d36b8382e02"
     },
     "phrases.es": {
       "path": "phrases.es.txt",
@@ -56,7 +56,7 @@
     "gloss.fr": {
       "path": "gloss.fr.txt",
       "license": "unencumbered",
-      "sha256": "f27a8495b1e2e1ce70e34174436664f0fe41bfd233181ae7b63fc4dd766b6d46"
+      "sha256": "7af3cef5d9c53afa27e11559856ba7f1e4843bbd2b49c9c80195aac7d4e6a1ed"
     },
     "phrases.pt": {
       "path": "phrases.pt.txt",
@@ -66,7 +66,7 @@
     "gloss.pt": {
       "path": "gloss.pt.txt",
       "license": "unencumbered",
-      "sha256": "5802dbeda98ac8237db58cafab2c6376b06f81d42af94428dd55a44bd1d21d31"
+      "sha256": "fefceb1e7a791663cc89d92bf003340c4f63f1eb6928c14bf183597a8d134d2a"
     },
     "phrases.zh": {
       "path": "phrases.zh.txt",
@@ -76,7 +76,7 @@
     "gloss.zh": {
       "path": "gloss.zh.txt",
       "license": "unencumbered",
-      "sha256": "bb766f55cb51f15bec14daf81ffd3ce87b88dc5671c05b01d76ba79867332f42"
+      "sha256": "94c2ebfcbffedf5cf559fc011c72186da0f23bccf4c4c6f592e66bed4275ca3e"
     },
     "letters": {
       "path": "letters.txt",

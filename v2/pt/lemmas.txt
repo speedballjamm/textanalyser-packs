@@ -1709,7 +1709,7 @@ proposta>propostas
 círculo>círculos
 perdedor>perdedora,perdedoras,perdedores
 aventura>aventuras,aventurazinha,aventurazinhas,aventurazita,aventurazitas
-barato>baratazinha,baratazinhas,baratazita,baratazitas,baratinha,baratinhas,baratinho,baratinhos,baratita,baratitas,baratito,baratitos,baratos,baratozinho,baratozinhos,baratozito,baratozitos,baratíssima,baratíssimas,baratíssimo,baratíssimos
+barato>baratazinha,baratazinhas,baratazita,baratazitas,baratinho,baratinhos,baratita,baratitas,baratito,baratitos,baratos,baratozinho,baratozinhos,baratozito,baratozitos,baratíssima,baratíssimas,baratíssimo,baratíssimos
 alugar>aluga,alugada,alugados,alugai,alugais,alugam,alugamo,alugamos,alugando,alugara,alugaram,alugaras,alugarde,alugardes,alugare,alugarei,alugareis,alugarem,alugaremos,alugares,alugaria,alugariam,alugarias,alugarmo,alugarmos,alugará,alugarás,alugarão,alugaríamos,alugaríeis,alugas,alugasse,alugassem,alugasses,alugaste,alugastes,alugava,alugavam,alugavas,alugo,alugou,alugue,aluguei,alugueis,aluguem,aluguemo,aluguemos,alugues,alugá,alugámo,alugámos,alugáramo,alugáramos,alugárei,alugáreis,alugásseis,alugássemos,alugávamo,alugávamos,alugávei
 palhaço>palhacinha,palhacinhas,palhacinho,palhacinhos,palhacita,palhacitas,palhacito,palhacitos,palhaça,palhaças,palhaços
 escuridão>escuridões
@@ -12738,6 +12738,8 @@ brinquedinho>brinquedinhos
 tudinho>tudinha,tudinhas,tudinhos
 lugarzinho>lugarzinhos
 viadinho>viadinhos
+baratinha>baratinhas
+ratão>ratões
 cafezinho>cafezinhos
 fado>fados
 dona>donas

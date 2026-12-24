@@ -10,8 +10,8 @@ correction ships as a file rather than as a new build of the app.
 | en | 1.0.281 | `v2/en/` |
 | es | 1.1.137 | `v2/es/` |
 | fr | 1.1.144 | `v2/fr/` |
-| id | 1.1.201 | `v2/id/` |
-| pt | 1.1.152 | `v2/pt/` |
+| id | 1.1.202 | `v2/id/` |
+| pt | 1.1.153 | `v2/pt/` |
 | zh | 1.1.132 | `v2/zh/` |
 
 Each pack is a directory of plain text plus a `pack.json` naming every file

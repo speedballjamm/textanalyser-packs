@@ -1,16 +1,16 @@
 {
   "id": "pt",
-  "version": "1.1.152",
+  "version": "1.1.153",
   "files": {
     "lex": {
       "path": "lex.txt",
       "license": "unencumbered",
-      "sha256": "46a2c33c17b53f1dab4ac73091522b8f86303fcf49a25aedc5b7f8c6663c5d6e"
+      "sha256": "b9a5232a23ca0eadde6b2f20d92536c82881976bea870c030440a7739d5deb1d"
     },
     "gloss.en": {
       "path": "gloss.en.txt",
       "license": "unencumbered",
-      "sha256": "c2232d1e8d0fb53e825d7c1293d86ea9a440b405716373aa55f3b92be452b308"
+      "sha256": "08f26b6b4423c52b5492f7e3355074bb9520982f10c194e025c45340de73bc8b"
     },
     "ranks": {
       "path": "ranks.txt",
@@ -20,7 +20,7 @@
     "lemmas": {
       "path": "lemmas.txt",
       "license": "ODbL-1.0",
-      "sha256": "7d4baeca7fb22c70495374ca42f699350b7da6c0c0fe73e16d0f6497ac892a06"
+      "sha256": "bb519a23633d7fe9fbb78c32fa4482bc1d8c484126bdc2a63c5561814630f3eb"
     },
     "learner": {
       "path": "learner.txt",
@@ -50,12 +50,12 @@
     "gloss.id": {
       "path": "gloss.id.txt",
       "license": "unencumbered",
-      "sha256": "3cd93286046122c2dc3d5965802296f1bfea601abb11f500bb685c8d46e49a58"
+      "sha256": "7324898f38c17d41a5c10fe018e19fc8d28e14e61ebafdf71ee668303b88b948"
     },
     "gloss.es": {
       "path": "gloss.es.txt",
       "license": "unencumbered",
-      "sha256": "5b15b10575d36591046ab41cc37df84073ff926681e10cdd6ef58c50fcca0033"
+      "sha256": "4c61e4661a609f5c61df484ee1176286ac9d725f8e0f536cbf824f4dd1156aac"
     },
     "phrases.es": {
       "path": "phrases.es.txt",
@@ -70,7 +70,7 @@
     "gloss.fr": {
       "path": "gloss.fr.txt",
       "license": "unencumbered",
-      "sha256": "abbd7d7ecbeaf9f0ef9e84fd30a423eb2bcfbc98cb7371ad683c18202df16740"
+      "sha256": "198642f38d41c183cfc6aeff80b88318bc8586544fa30158716c0dd59e97a806"
     },
     "letters": {
       "path": "letters.txt",
@@ -135,7 +135,7 @@
     "gloss.zh": {
       "path": "gloss.zh.txt",
       "license": "unencumbered",
-      "sha256": "bcbdd82a3f0f6ba621fafcaab491e1097b9267bfc96096871eb362cfe9dcec85"
+      "sha256": "4326a621eec6ea82d6d91a7465efec2212a17486450c5a5a50cedef57ae5b5fc"
     },
     "phrases.zh": {
       "path": "phrases.zh.txt",
@@ -150,7 +150,7 @@
     "derive": {
       "path": "derive.txt",
       "license": "unencumbered",
-      "sha256": "a0ee4ec617ab3d31cf5a8cefa30f52196638e9a8616e182b7c53ef758d3a50ec"
+      "sha256": "de108070d54fcfd7e41d674320448331eeb66706f6a6ee428966776641eeed60"
     }
   }
 }

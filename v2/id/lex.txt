@@ -17242,4 +17242,6 @@ lebaran|5||n.
 nyepi|5|sepi|
 ogoh-ogoh|5||
 pecalang|5||
+rambutan|5|rambut|n.
+kancil|5||n.
 seumur|5|umur|
